@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="818" viewBox="0 0 560 818" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Resting EEG examples</title>
+<desc id="desc">Mean occipital power spectra with eyes open and eyes closed, before and after tokenization. The classifier panel displays four windows per condition for each held-out participant. The vertical dashed line is the decision threshold.</desc>
+<text x="8" y="28" font-size="24" font-weight="650" text-anchor="start" fill="#e9f1fa">Occipital alpha power</text>
+<text x="8" y="55" font-size="18" font-weight="400" text-anchor="start" fill="#b9cadd">O1 and O2 · 40 participants</text>
+<rect x="159.357" y="119" width="81.9643" height="207" fill="#78a2ff" opacity="0.1" rx="0"/>
+<text x="200.339" y="136.595" font-size="16" font-weight="400" text-anchor="middle" fill="#b9cadd">8–13 Hz</text>
+<text x="49" y="331" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">0</text>
+<path d="M61 326.0h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="49" y="289.6" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">2</text>
+<path d="M61 284.6h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="49" y="248.2" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">4</text>
+<path d="M61 243.2h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="49" y="206.8" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">6</text>
+<path d="M61 201.8h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="49" y="165.4" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">8</text>
+<path d="M61 160.4h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="49" y="124" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">10</text>
+<path d="M61 119.0h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="61" y="350" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">2</text>
+<text x="110.179" y="350" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">5</text>
+<text x="192.143" y="350" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">10</text>
+<text x="274.107" y="350" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">15</text>
+<text x="356.071" y="350" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">20</text>
+<text x="438.036" y="350" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">25</text>
+<text x="520" y="350" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">30</text>
+<path d="M61.00,130.56 69.20,174.77 77.39,206.72 85.59,222.28 93.79,246.56 101.98,262.19 110.18,267.33 118.38,276.54 126.57,277.44 134.77,273.12 142.96,266.40 151.16,267.15 159.36,277.35 167.55,278.07 175.75,278.28 183.95,275.27 192.14,277.29 200.34,278.13 208.54,278.60 216.73,280.42 224.93,287.67 233.12,292.99 241.32,296.32 249.52,297.18 257.71,298.70 265.91,298.45 274.11,301.42 282.30,302.01 290.50,302.45 298.70,303.40 306.89,304.05 315.09,303.18 323.29,304.74 331.48,305.92 339.68,306.95 347.88,307.63 356.07,308.44 364.27,310.29 372.46,309.94 380.66,310.74 388.86,311.86 397.05,310.66 405.25,311.73 413.45,313.89 421.64,314.42 429.84,314.04 438.04,315.02 446.23,316.02 454.43,316.67 462.62,316.97 470.82,316.63 479.02,316.61 487.21,317.28 495.41,317.87 503.61,318.53 511.80,318.41 520.00,318.46" fill="none" stroke="#78a2ff" stroke-width="3.0" stroke-opacity="1.0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M61.00,129.15 69.20,175.00 77.39,205.70 85.59,220.81 93.79,246.08 101.98,261.29 110.18,266.48 118.38,276.89 126.57,278.26 134.77,274.93 142.96,268.00 151.16,268.48 159.36,278.16 167.55,278.25 175.75,279.48 183.95,277.78 192.14,279.23 200.34,279.68 208.54,280.46 216.73,282.17 224.93,289.20 233.12,293.83 241.32,296.84 249.52,297.25 257.71,298.72 265.91,299.10 274.11,301.88 282.30,302.77 290.50,302.93 298.70,304.79 306.89,305.68 315.09,304.96 323.29,305.89 331.48,306.61 339.68,307.05 347.88,301.05 356.07,283.31 364.27,304.18 372.46,309.76 380.66,311.18 388.86,312.60 397.05,311.72 405.25,312.89 413.45,314.53 421.64,315.12 429.84,315.10 438.04,315.83 446.23,316.61 454.43,317.42 462.62,317.67 470.82,317.66 479.02,317.75 487.21,318.05 495.41,318.59 503.61,319.20 511.80,318.88 520.00,319.10" fill="none" stroke="#78a2ff" stroke-width="2.45" stroke-opacity="1.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M61.00,220.05 69.20,245.05 77.39,264.77 85.59,269.81 93.79,275.11 101.98,283.68 110.18,289.32 118.38,290.83 126.57,285.85 134.77,284.62 142.96,285.14 151.16,281.48 159.36,275.69 167.55,257.68 175.75,227.47 183.95,202.68 192.14,183.20 200.34,172.39 208.54,189.87 216.73,226.80 224.93,270.69 233.12,287.72 241.32,297.60 249.52,302.17 257.71,304.85 265.91,305.83 274.11,306.23 282.30,306.82 290.50,306.95 298.70,306.84 306.89,304.80 315.09,305.36 323.29,306.93 331.48,307.10 339.68,306.84 347.88,308.25 356.07,309.52 364.27,309.50 372.46,310.85 380.66,313.40 388.86,314.74 397.05,314.91 405.25,315.57 413.45,317.37 421.64,317.87 429.84,318.47 438.04,319.14 446.23,319.09 454.43,319.35 462.62,320.15 470.82,320.56 479.02,320.51 487.21,320.67 495.41,320.77 503.61,320.82 511.80,320.91 520.00,321.36" fill="none" stroke="#39d4b8" stroke-width="3.0" stroke-opacity="1.0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M61.00,218.55 69.20,243.78 77.39,263.97 85.59,270.20 93.79,275.87 101.98,283.15 110.18,289.35 118.38,291.69 126.57,287.76 134.77,285.56 142.96,284.80 151.16,282.13 159.36,277.04 167.55,259.88 175.75,229.93 183.95,205.15 192.14,186.80 200.34,177.21 208.54,192.78 216.73,228.33 224.93,270.92 233.12,287.57 241.32,297.79 249.52,301.70 257.71,304.26 265.91,305.48 274.11,306.03 282.30,306.44 290.50,306.74 298.70,306.63 306.89,304.50 315.09,305.61 323.29,306.92 331.48,307.50 339.68,307.13 347.88,304.45 356.07,293.97 364.27,305.05 372.46,310.80 380.66,313.93 388.86,315.09 397.05,315.12 405.25,315.81 413.45,317.67 421.64,317.82 429.84,318.35 438.04,319.17 446.23,319.06 454.43,319.37 462.62,320.27 470.82,320.63 479.02,320.60 487.21,320.89 495.41,321.00 503.61,321.07 511.80,321.07 520.00,321.65" fill="none" stroke="#39d4b8" stroke-width="2.45" stroke-opacity="1.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="290.5" y="382" font-size="18.5" font-weight="400" text-anchor="middle" fill="#b9cadd">Frequency (Hz)</text>
+<g transform="translate(18 222.5) rotate(-90)"><text x="0" y="0" font-size="17.5" font-weight="400" text-anchor="middle" fill="#b9cadd">Power (% per bin)</text></g>
+<path d="M61 85h40" fill="none" stroke="#b9cadd" stroke-width="2.7" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="112" y="91" font-size="18" font-weight="400" text-anchor="start" fill="#b9cadd">Recorded</text>
+<path d="M253 85h40" fill="none" stroke="#b9cadd" stroke-width="2.7" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="304" y="91" font-size="18" font-weight="400" text-anchor="start" fill="#b9cadd">Reconstructed</text>
+<text x="8" y="440" font-size="24" font-weight="650" text-anchor="start" fill="#e9f1fa">Eyes open or closed?</text>
+<text x="8" y="467" font-size="18" font-weight="400" text-anchor="start" fill="#b9cadd">Frozen features · 8 held-out participants</text>
+<path d="M61.00 531v207" fill="none" stroke="#324253" stroke-width="1.25" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="61" y="762" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">−0.8</text>
+<path d="M169.00 531v207" fill="none" stroke="#324253" stroke-width="1.25" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="169" y="762" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">−0.4</text>
+<path d="M277.00 531v207" fill="none" stroke="#b9cadd" stroke-width="1.25" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="277" y="762" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">0</text>
+<path d="M385.00 531v207" fill="none" stroke="#324253" stroke-width="1.25" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="385" y="762" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">0.4</text>
+<path d="M493.00 531v207" fill="none" stroke="#324253" stroke-width="1.25" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="493" y="762" font-size="16.5" font-weight="400" text-anchor="middle" fill="#b9cadd">0.8</text>
+<path d="M61 543.9h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="548.938" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S33</text>
+<circle cx="235.777" cy="538.44" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="192.789" cy="539.44" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="245.357" cy="540.44" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="224.295" cy="541.44" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M209.59 541.48l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M183.19 542.48l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M222.39 543.48l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M216.51 544.48l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M61 569.8h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="574.812" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S34</text>
+<circle cx="485.474" cy="564.31" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="307.447" cy="565.31" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="249.686" cy="566.31" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="304.273" cy="567.31" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M272.86 567.36l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M224.41 568.36l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M248.50 569.36l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M372.29 570.36l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M61 595.7h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="600.688" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S35</text>
+<circle cx="220.697" cy="590.19" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="247.329" cy="591.19" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="173.580" cy="592.19" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="141.857" cy="593.19" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M506.18 593.23l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M223.48 594.23l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M398.65 595.23l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M160.32 596.23l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M61 621.6h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="626.562" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S36</text>
+<circle cx="144.920" cy="616.06" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="312.847" cy="617.06" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="107.880" cy="618.06" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="161.473" cy="619.06" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M138.20 619.11l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M290.32 620.11l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M226.98 621.11l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M251.38 622.11l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M61 647.4h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="652.438" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S37</text>
+<circle cx="125.711" cy="641.94" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="96.540" cy="642.94" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="124.190" cy="643.94" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="219.011" cy="644.94" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M202.68 644.98l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M130.95 645.98l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M133.96 646.98l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M75.68 647.98l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M61 673.3h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="678.312" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S38</text>
+<circle cx="111.308" cy="667.81" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="139.992" cy="668.81" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="141.967" cy="669.81" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="122.186" cy="670.81" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M298.95 670.86l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M231.09 671.86l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M230.84 672.86l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M207.73 673.86l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M61 699.2h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="704.188" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S39</text>
+<circle cx="142.256" cy="693.69" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="87.676" cy="694.69" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="168.091" cy="695.69" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="151.703" cy="696.69" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M328.44 696.73l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M212.18 697.73l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M235.65 698.73l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M206.10 699.73l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M61 725.1h459" fill="none" stroke="#324253" stroke-width="1.1" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="50" y="730.062" font-size="16" font-weight="400" text-anchor="end" fill="#b9cadd">S40</text>
+<circle cx="122.879" cy="719.56" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="85.041" cy="720.56" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="85.856" cy="721.56" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<circle cx="97.029" cy="722.56" r="4.2" fill="#78a2ff" fill-opacity=".83"/>
+<path d="M372.50 722.61l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M237.99 723.61l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M155.07 724.61l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<path d="M464.44 725.61l4.2 8.4h-8.4Z" fill="#39d4b8" fill-opacity=".87"/>
+<circle cx="65.000" cy="497.00" r="6.3" fill="#78a2ff" fill-opacity=".83"/>
+<text x="82" y="503" font-size="18" font-weight="400" text-anchor="start" fill="#b9cadd">Eyes open</text>
+<path d="M251.00 489.57l6.3 12.6h-12.6Z" fill="#39d4b8" fill-opacity=".87"/>
+<text x="268" y="503" font-size="18" font-weight="400" text-anchor="start" fill="#b9cadd">Eyes closed</text>
+<text x="290.5" y="794" font-size="18.5" font-weight="400" text-anchor="middle" fill="#b9cadd">Ridge classifier score</text>
+</svg>

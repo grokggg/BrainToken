@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="40" viewBox="0 0 144 40" role="img" aria-labelledby="name">
+  <title id="name">Website</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="142" y2="38">
+      <stop stop-color="#345ecb"/>
+      <stop offset=".45" stop-color="#1b9bbb"/>
+      <stop offset=".79" stop-color="#45b692"/>
+      <stop offset="1" stop-color="#b6bc70"/>
+    </linearGradient>
+    <linearGradient id="surface">
+      <stop stop-color="#10192b"/>
+      <stop offset="1" stop-color="#101c1e"/>
+    </linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="142.5" height="38.5" rx="9" fill="url(#surface)" stroke="url(#rim)" stroke-width="1.5"/>
+  <g transform="translate(18 12)">
+    <rect width="7" height="7" rx="1.5" fill="#2582ff"/>
+    <rect x="9" width="7" height="7" rx="1.5" fill="#16c9ea"/>
+    <rect y="9" width="7" height="7" rx="1.5" fill="#78eac1"/>
+    <rect x="9" y="9" width="7" height="7" rx="1.5" fill="#f2df8f"/>
+  </g>
+  <text x="75" y="25.5" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="500" font-size="16" letter-spacing="-.24" fill="#f0f6fc">Website</text>
+  <path d="M115 25l10-10m-9 0h9v9" stroke="#aadad6" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

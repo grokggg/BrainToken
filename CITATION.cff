@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use BrainToken, its code or its pretrained weights in your research, please cite BrainMU 1.0."
+title: "BrainToken"
+type: software
+authors:
+  - name: "BrainMU Team"
+version: "0.1.0"
+repository-code: "https://github.com/BAAI-Brain-Inspired-Group/braintoken"
+url: "https://huggingface.co/collections/baai-brain/braintoken-1221-6b267adf9fb1ac3abf066658"
+license: Apache-2.0
+preferred-citation:
+  type: generic
+  title: "BrainMU 1.0"
+  authors:
+    - name: "BrainMU Team"
+  year: 2026
+  url: "https://brainmu.com"
+keywords:
+  - neuroscience
+  - neural signals
+  - vector quantization
+  - tokenization

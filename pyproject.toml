@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "braintoken"
+version = "0.1.0"
+description = "Pretrained tokenizers for neural and behavioral recordings"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Beijing Academy of Artificial Intelligence" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "huggingface-hub>=0.25",
+    "numpy>=1.26",
+    "safetensors>=0.5",
+    "scipy>=1.11",
+    "torch>=2.4",
+]
+
+[project.urls]
+Repository = "https://github.com/BAAI-Brain-Inspired-Group/braintoken"
+Weights = "https://huggingface.co/collections/baai-brain/braintoken-1221-6b267adf9fb1ac3abf066658"
+Issues = "https://github.com/BAAI-Brain-Inspired-Group/braintoken/issues"
+
+[project.optional-dependencies]
+examples = ["matplotlib>=3.8", "jupyterlab>=4", "ipywidgets>=8", "scikit-learn>=1.3"]
+data = ["edfio>=0.4", "h5py>=3.10", "mne>=1.8", "nibabel>=5.2"]
+dev = ["build>=1", "pytest>=8", "ruff>=0.11", "nbclient>=0.10", "nbformat>=5.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"braintoken.configs" = ["*.json", "reference.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["braintoken"]

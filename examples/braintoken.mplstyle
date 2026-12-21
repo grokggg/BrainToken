@@ -1,0 +1,33 @@
+# Common plot settings for the BrainToken tutorials.
+figure.figsize: 10, 3.5
+figure.dpi: 115
+figure.facecolor: white
+figure.constrained_layout.use: True
+font.family: DejaVu Sans
+font.size: 10
+text.color: 192D45
+axes.titlelocation: left
+axes.titlesize: 12
+axes.titleweight: bold
+axes.titlepad: 11
+axes.labelsize: 10
+axes.labelcolor: 40536B
+axes.edgecolor: BDCAD8
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.axisbelow: True
+axes.prop_cycle: cycler('color', ['214F95','049784','C4682A','7C52AC'])
+axes.xmargin: 0.01
+grid.color: E1E9F0
+grid.linewidth: 0.6
+xtick.color: 415773
+ytick.color: 415773
+xtick.labelsize: 9
+ytick.labelsize: 9
+legend.frameon: False
+legend.fontsize: 9
+lines.linewidth: 1.4
+image.cmap: viridis
+savefig.facecolor: white
+savefig.bbox: tight
